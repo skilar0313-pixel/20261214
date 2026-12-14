@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商周青銅酒器之形制、工藝與禮制文化</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 導覽列 -->
+    <header class="navbar">
+        <div class="logo">商周青銅酒器賞析</div>
+        <nav>
+            <a href="#intro">壹、緒論</a>
+            <a href="#gallery">貳、形制考析</a>
+            <a href="#craft">參、紋飾與工藝</a>
+            <a href="#stories">肆、歷史與禮制</a>
+            <a href="#games" class="nav-highlight">伍、互動工坊</a>
+            <a href="#references">陸、參考文獻</a>
+        </nav>
+    </header>
+
+    <!-- 主視覺區 -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">CHINESE BRONZE WINE VESSELS</p>
+            <h1>商周青銅酒器之形制、工藝與禮制文化</h1>
+            <p class="hero-desc">「國之大事，在祀與戎。」從飲酒器、盛酒器到注酒與盥洗禮器，探討商周青銅酒器之形制結構、塊范法工藝與酒禮制度之演變。</p>
+            <div class="hero-btns">
+                <a href="#gallery" class="btn-primary">瀏覽器物圖鑑</a>
+                <a href="#stories" class="btn-secondary">觀影式小故事</a>
+                <a href="#games" class="btn-secondary">進入互動工坊</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 壹、緒論 -->
+    <section id="intro" class="section container">
+        <div class="section-header">
+            <h2>壹、緒論</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="intro-grid">
+            <div class="intro-card">
+                <h3>一、研究動機與主題界定</h3>
+                <p>中國青銅時代跨越夏、商、周三代，尤以商代晚期至西周時期之青銅禮器最為興盛。在各類青銅禮器中，酒器數量龐大、器型繁複，工藝與藝術成就居於首位。本專題涵蓋飲酒器（子父辛爵、父丙爵、觚形器）、盛酒與貯酒器（亞行文方彝、商壺、祖辛尊、祖乙尊、豬形尊、百福鳥）及注酒與盥洗禮器（陳伯元匜、乳丁紋簋）。</p>
+            </div>
+            <div class="intro-card">
+                <h3>二、商周酒禮文化之歷史背景</h3>
+                <p>《左傳·成公十三年》載：「國之大事，在祀與戎。」在商周奴隸制與宗法分封體制下，祭祀祖先與神明是維繫國家統治合法性的核心儀式，酒則是溝通人神的重要媒介。商代崇尚鬼神，「先鬼而後禮」；西周建立後推行節制飲酒，酒器組合與形制隨之產生顯著演變。</p>
+            </div>
+            <div class="intro-card">
+                <h3>三、器物功能分工體系</h3>
+                <p>商周宴饗與祭祀中，從貯酒、盛酒、溫酒、濾渣到飲酒皆有專屬器皿，形成高度專業化的禮器體系，尤以「一爵一觚」為商代貴族標準配置，反映古人「器以藏禮」的造物秩序。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 貳、商周青銅酒器之分類與形制考析 -->
+    <section id="gallery" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>貳、商周青銅酒器之分類與形制考析</h2>
+                <p>依功能分類檢視器物，點擊「深入賞析」查看形制結構與禮制意涵</p>
+                <div class="divider"></div>
+            </div>
+
+            <!-- 分類按鈕 -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部文物 (9)</button>
+                <button class="filter-btn" data-filter="drink">一、飲酒與溫酒之器</button>
+                <button class="filter-btn" data-filter="store">二、盛酒與貯酒之器</button>
+                <button class="filter-btn" data-filter="pour">三、注酒與盥洗禮器</button>
+            </div>
+
+            <!-- 文物卡片網格 -->
+            <div class="artifact-grid" id="artifactGrid"></div>
+        </div>
+    </section>
+
+    <!-- 參、商周青銅酒器之紋飾內涵與鑄造工藝 -->
+    <section id="craft" class="section container">
+        <div class="section-header">
+            <h2>參、商周青銅酒器之紋飾內涵與鑄造工藝</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="craft-layout">
+            <div class="craft-box">
+                <h3>一、紋飾母題與文化象徵</h3>
+                <ul class="craft-list">
+                    <li><strong>（一）獸面紋（饕餮紋）：</strong>以鼻樑為中軸左右嚴格對稱，圓睜雙目與內捲巨角營造「獰厲的美」，象徵溝通天地的神靈使者，見於〈亞行文方彝〉蓋面與器腹、〈父丙爵〉器蓋等。</li>
+                    <li><strong>（二）雲雷紋與三層花工藝：</strong>商代晚期器表多採滿花裝飾，以細密回字形雲雷紋為地紋，襯托凸起獸面主紋，並於主紋表面刻畫陰線，形成「地紋—主紋—主紋上陰刻線」三層結構。</li>
+                    <li><strong>（三）西周晚期之竊曲紋與重環紋：</strong>西周晚期宗教神祕感衰退，紋飾轉為幾何化、線條流暢的竊曲紋與重環紋（如〈陳伯元匜〉口沿），反映審美向理性秩序轉向。</li>
+                </ul>
+            </div>
+
+            <div class="craft-box">
+                <h3>二、塊范法鑄造技術與扉稜結構</h3>
+                <div class="steps-timeline">
+                    <div class="step-item">
+                        <span class="step-num">01</span>
+                        <div>
+                            <h4>塑製泥模</h4>
+                            <p>以細膩黏土塑出實心器型，半乾時以刻刀精雕獸面紋與雲雷紋。</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-num">02</span>
+                        <div>
+                            <h4>翻製外范</h4>
+                            <p>泥模外敷濕泥，乾燥後依器型結構分塊切下，形成帶有陰文印痕的外范。</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-num">03</span>
+                        <div>
+                            <h4>合范澆鑄</h4>
+                            <p>製作內范（器芯）並與外范合攏預留空隙，注入攝氏千度以上銅錫合金液。</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-num">04</span>
+                        <div>
+                            <h4>拆范修整與扉稜工藝</h4>
+                            <p>冷卻拆范打磨後，將陶范拼接的「合范線」化為鋸齒狀扉稜，兼具加固與立體美感。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 肆、青銅酒器所見之商周歷史與禮制變遷（含觀影感互動小故事） -->
+    <section id="stories" class="section bg-dark">
+        <div class="container">
+            <div class="section-header light">
+                <h2>肆、青銅酒器所見之商周歷史與禮制變遷</h2>
+                <p>結合考古出土實物與傳世文獻，先以寬銀幕觀影互動進入歷史現場，再對照史料重點</p>
+                <div class="divider"></div>
+            </div>
+
+            <!-- 觀影感互動小故事劇場 -->
+            <div class="cinema-wrapper">
+                <div class="cinema-topbar">
+                    <div class="reel-info">
+                        <span class="rec-dot"></span>
+                        <span id="reelCode">REEL 01 / 03</span>
+                        <span class="sep">|</span>
+                        <span id="reelEra">商代晚期・安陽殷墟</span>
+                    </div>
+                    <div class="cinema-controls">
+                        <button type="button" id="toggleLetterboxBtn" class="cinema-btn-ghost">寬銀幕：開</button>
+                        <button type="button" id="replaySceneBtn" class="cinema-btn-ghost">重播本幕</button>
+                    </div>
+                </div>
+
+                <div class="cinema-screen ken-burns" id="cinemaScreen">
+                    <div class="letterbox-bar top-bar">
+                        <span id="sceneTimecode">00:01:14:02</span>
+                        <span>2.35:1 ANAMORPHIC</span>
+                    </div>
+
+                    <div class="stage-backdrop">
+                        <div class="ambient-glow" id="ambientGlow"></div>
+                        <div class="film-grain"></div>
+                        <img id="sceneBgImg" src="images/jue1.jpg" alt="場景器物" onerror="this.style.opacity='0.12'">
+                    </div>
+
+                    <div class="cinema-overlay">
+                        <div class="director-note" id="directorNote">【鏡頭推近】青銅爵三足立於炭火餘燼之上，酒氣與茅草香交織。</div>
+                        <h3 class="scene-title" id="sceneTitle">第一幕：祀典與酒香</h3>
+                        <p class="scene-subtitle" id="sceneSubtitle">「國之大事，在祀與戎。」——酒不只是飲品，更是通神的祭媒。</p>
+
+                        <div class="dialogue-box">
+                            <p id="narrationText" class="narration-text"></p>
+                        </div>
+
+                        <div class="choice-panel">
+                            <div class="choice-prompt" id="choicePrompt">觀影互動：選擇你的觀察視角或儀式抉擇</div>
+                            <div class="choice-buttons" id="choiceButtons"></div>
+                            <div class="choice-outcome hidden" id="choiceOutcome"></div>
+                        </div>
+                    </div>
+
+                    <div class="letterbox-bar bottom-bar">
+                        <div class="progress-track">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="nav-arrows">
+                            <button type="button" id="prevSceneBtn" class="cinema-nav-btn">◀ 上一幕</button>
+                            <span id="sceneIndicator">1 / 3</span>
+                            <button type="button" id="nextSceneBtn" class="cinema-nav-btn">下一幕 ▶</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chapter-strip">
+                    <button type="button" class="chapter-pill active" data-scene="0">01. 殷墟祀典與爵觚之禮</button>
+                    <button type="button" class="chapter-pill" data-scene="1">02. 朝歌夜宴與《酒誥》禁令</button>
+                    <button type="button" class="chapter-pill" data-scene="2">03. 陳伯元匜與沃盥之禮</button>
+                </div>
+            </div>
+
+            <!-- 史料重點卡片 -->
+            <div class="story-cards">
+                <article class="story-card">
+                    <div class="story-tag">一、殷墟婦好墓出土酒器與商代重酒禮制</div>
+                    <h3>王室大墓隨葬成套酒器之實證</h3>
+                    <p>1976年河南安陽殷墟發掘商王武丁王后「婦好」墓，出土1,928件隨葬品中青銅器達468件，其中青銅酒器逾300件（佔比逾七成，含40件爵、53件觚）。婦好兼具王后與女將軍身分，成套酒器印證《禮記·表記》「殷人尊神，率民以事神，先鬼而後禮」之禮俗。</p>
+                </article>
+
+                <article class="story-card">
+                    <div class="story-tag">二、商末酗酒亡國與周公《酒誥》之禁酒令</div>
+                    <h3>從重酒狂歡到敬德節飲之轉折</h3>
+                    <p>《史記·殷本紀》載商紂王於朝歌「以酒為池，懸肉為林，為長夜之飲」，終致牧野之戰亡國。西周建立後，周公頒布《尚書·酒誥》，規定僅祭祀可用酒（「祀茲酒」），群飲酗酒者處以重刑。西周中期後爵、觚漸退場，轉向以壺、盤、匜等器為核心的禮制。</p>
+                </article>
+
+                <article class="story-card">
+                    <div class="story-tag">三、西周諸侯聯姻與媵器制度：以陳伯元匜為例</div>
+                    <h3>沃盥之禮與宗法婚姻紐帶</h3>
+                    <p>據《殷周金文集成》著錄考證，西周晚期〈陳伯元匜〉為陳國國君為女兒出嫁鑄造之陪嫁禮器（媵器）。婚禮與祭祀前，侍者捧匜傾倒清水或香酒為貴族潔手，下以青銅盤承接，即「沃盥之禮」，體現西周諸侯聯姻與宗法倫理。</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 伍、互動體驗工坊 -->
+    <section id="games" class="section container">
+        <div class="section-header">
+            <h2>伍、商周青銅酒器互動學習工坊</h2>
+            <p>透過知識測驗與鑄造工序排序，檢驗酒器形制、工藝與歷史禮制概念</p>
+            <div class="divider"></div>
+        </div>
+
+        <div class="games-wrapper">
+            <!-- 遊戲一：商周酒禮知識問答 -->
+            <div class="game-box">
+                <div class="game-badge">互動測驗一</div>
+                <h3>商周酒禮與器物功能辨識</h3>
+                <p class="game-intro">根據器物結構與歷史文獻，選出最符合之選項（共 5 題）：</p>
+                
+                <div id="quizContainer">
+                    <div class="quiz-progress">第 <span id="qCurrent">1</span> / 5 題 ｜ 得分：<span id="qScore">0</span></div>
+                    <h4 id="qQuestion" class="quiz-question">題目載入中...</h4>
+                    <div id="qOptions" class="quiz-options"></div>
+                    <div id="qFeedback" class="quiz-feedback hidden"></div>
+                    <button id="qNextBtn" class="btn-primary hidden">下一題</button>
+                </div>
+            </div>
+
+            <!-- 遊戲二：塊范法鑄造工序排序 -->
+            <div class="game-box">
+                <div class="game-badge">互動測驗二</div>
+                <h3>塊范法鑄造工序排序模擬</h3>
+                <p class="game-intro">請依塊范法鑄造先後順序，依序點擊下方 4 張工序卡片：</p>
+                
+                <div class="casting-slots" id="castingSlots">
+                    <div class="slot" data-step="1">步驟 1：尚未選擇</div>
+                    <div class="slot" data-step="2">步驟 2：尚未選擇</div>
+                    <div class="slot" data-step="3">步驟 3：尚未選擇</div>
+                    <div class="slot" data-step="4">步驟 4：尚未選擇</div>
+                </div>
+
+                <div class="casting-pool" id="castingPool">
+                    <button class="pool-card" data-order="3">注入攝氏千度以上銅錫合金液（合范澆鑄）</button>
+                    <button class="pool-card" data-order="1">以黏土塑形並精雕紋飾（塑製泥模）</button>
+                    <button class="pool-card" data-order="4">冷卻拆范打磨並修飾扉稜（拆范修整）</button>
+                    <button class="pool-card" data-order="2">外敷濕泥乾燥後分塊取下陰文模（翻製外范）</button>
+                </div>
+
+                <div id="castingResult" class="quiz-feedback hidden"></div>
+                <button id="resetCastingBtn" class="btn-secondary" style="margin-top: 12px;">重新排序</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 陸、參考文獻 -->
+    <section id="references" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>陸、參考文獻</h2>
+                <div class="divider"></div>
+            </div>
+            <ol class="ref-list">
+                <li>中國社會科學院考古研究所編著：《殷墟婦好墓》，北京：文物出版社，1980年。</li>
+                <li>（漢）司馬遷撰，（宋）裴駰集解：《史記·殷本紀》，北京：中華書局，1982年。</li>
+                <li>（清）孫星衍撰：《尚書今古文注疏·周書·酒誥》，北京：中華書局，1986年。</li>
+                <li>中國社會科學院考古研究所編：《殷周金文集成》，北京：中華書局，1984–1994年。</li>
+                <li>國立故宮博物院編輯委員會：《商周青銅酒器特展圖錄》，臺北：國立故宮博物院，1989年。</li>
+                <li>馬承源主編：《中國青銅器》，上海：上海古籍出版社，2003年。</li>
+                <li>杜迺松：《中國古代青銅器小辭典》，北京：文物出版社，2005年。</li>
+                <li>李濟：《安陽：殷商古都發現、發掘與復原的歷史》，北京：中國社會科學出版社，2007年。</li>
+                <li>李澤厚：《美的歷程》，北京：生活·讀書·新知三聯書店，2009年。</li>
+                <li>朱鳳瀚：《中國青銅器綜論》，上海：上海古籍出版社，2009年。</li>
+                <li>許倬雲：《西周史》，北京：生活·讀書·新知三聯書店，2012年。</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer>
+        <p>商周青銅酒器之形制、工藝與禮制文化｜中國文物賞析專題</p>
+    </footer>
+
+    <!-- 文物詳細介紹彈出視窗 -->
+    <div id="artifactModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <span class="modal-era" id="modalEra">時代</span>
+            <h3 id="modalTitle">文物名稱</h3>
+            <p class="modal-type" id="modalType">器物類別</p>
+            <img id="modalImg" src="" alt="" onerror="this.style.display='none'" style="width:100%; max-height:260px; object-fit:cover; border-radius:4px; margin-top:12px;">
+            <div class="divider" style="margin: 15px 0;"></div>
+            <h4>【形制與結構考析】</h4>
+            <p id="modalForm"></p>
+            <h4>【功能與禮制意涵】</h4>
+            <p id="modalCulture"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
